@@ -1,4 +1,4 @@
-# Welcome to the digital_front wiki!
+# Welcome to the Digital Front wiki!
 
 ## [Features List](Features-List)
 

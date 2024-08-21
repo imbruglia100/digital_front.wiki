@@ -1,6 +1,4 @@
-Welcome to the digital_front wiki!
-
-# Welcome to the Cashmo wiki!
+# Welcome to the digital_front wiki!
 
 ## [Features List](Features-List)
 

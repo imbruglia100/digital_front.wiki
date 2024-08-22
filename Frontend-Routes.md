@@ -6,8 +6,14 @@
 ```GET /stores```
 - Gets all stores
 
+```GET /stores/:storeId```
+- Gets a specific store
+
 ```GET /user/stores```
 - Gets all users stores
+
+```GET /user/stores/:storeId```
+- Gets edit page for users store
 
 ## Product
 ```GET /user/products```

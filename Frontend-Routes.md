@@ -10,6 +10,12 @@
 - Gets all users stores
 
 ## Product
+```GET /user/products```
+- Gets all products created by user
+
+```GET /user/products/:productId```
+- Gets edit page for product created by user
+
 ```GET /store/:storeId```
 - Gets all products in a store
 

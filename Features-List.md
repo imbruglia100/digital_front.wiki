@@ -1,6 +1,6 @@
 # Minimum Required
 
-## Storefronts
+## Stores
 - A user should be able to create a Store
 - A user should be able to edit the Store
 - A user should be able to see all Stores

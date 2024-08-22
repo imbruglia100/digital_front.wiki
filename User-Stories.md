@@ -34,7 +34,7 @@
 
 ### Create Store
 - As a logged-in user, I want to be able to create contracts
-  - When I'm on the ```/current/stores``` page:
+  - When I'm on the ```/user/stores``` page:
     - I can click a create store button and fill out the form
       - So I can open up a store
 
@@ -45,13 +45,13 @@
 
 ### Edit Store
 - As a logged-in user, I want to be able to edit my Store
-  - When I'm on the ```/current/stores``` page:
+  - When I'm on the ```/user/stores``` page:
     - I can see and click the edit button on my store
       - So I can edit a Store
 
 ### Delete Store
 - As a logged-in user, I want to be able to delete my store
-  - When I'm on the ```/current/stores``` page:
+  - When I'm on the ```/user/stores``` page:
     - I can see and click delete on my store
       - So I can delete a store
 
@@ -59,23 +59,23 @@
 
 ### Create Product
 - As a logged-in user, I want to be able to create a Product
-  - When I'm on the ```/current/stores/:storeId``` page:
+  - When I'm on the ```/user/stores/:storeId``` page:
     - I can click a create products button and fill out the form
       - So I can have more Products on my storefront
 
 ### View Products
 - As a logged-in user or logged-out user, I want to be able to see all my Products
-  - When I'm on the ```/current/stores/:storeId``` page:
+  - When I'm on the ```/user/stores/:storeId``` page:
     - I can see a list of all my products
 
 ### Edit Products
 - As a logged-in user, I want to be able to edit a payment method
-  - When I'm on the ```/current/stores/:storeId``` page:
+  - When I'm on the ```/user/stores/:storeId``` page:
     - I can click an edit button on the payment method I'd like to edit
       - So I can edit a payment method
 
 ### Delete Products
 - As a logged-in user, I want to be able to delete a Product
-  - When I'm on the ```/current/stores/:storeId``` page:
+  - When I'm on the ```/user/stores/:storeId``` page:
     - I can click a delete button on the product I'd like to delete
       - So I can delete a product
